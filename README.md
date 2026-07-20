@@ -1,19 +1,19 @@
 Hi,I'm Amulya
 7th Semester Engineering Student,
 Interested in Software Development
-Currently learning Git,GitHub,Java,HTML,CSS, and JavaScript
+Currently learning Git , GitHub , Java , HTML , CSS, and JavaScript
 
 
 Working on IOT and Software Projects
 
 
 SKILLS
--Java
--C
--HTML
--CSS
--Javascript
--Git & GitHub
+-Java,
+C,
+HTML,
+CSS,
+Javascript,
+Git & GitHub.
 
 
 PROJECTS
